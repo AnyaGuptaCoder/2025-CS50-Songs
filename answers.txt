@@ -1,0 +1,2 @@
+I think spotify uses the values like danceablilty to tell the user that they listen to very energetic or very calm songs, and genres to get a sense of their music taste.
+Overall spotify can use averages (there may be multiple if the graph of averages is multimodal but other than that) to recommend similar songs that have similar values.
